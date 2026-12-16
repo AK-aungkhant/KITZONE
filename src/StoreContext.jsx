@@ -9,9 +9,9 @@ import {
 
 const StoreContext = createContext(null);
 
-const API_URL = "http://localhost:5001/api/products";
-const AUTH_URL = "http://localhost:5001/api/auth";
-const ORDER_URL = "http://localhost:5001/api/orders";
+const API_URL = "https://kitzone-1pta.onrender.com/api/products";
+const AUTH_URL = "https://kitzone-1pta.onrender.com/api/auth";
+const ORDER_URL = "https://kitzone-1pta.onrender.com/api/orders";
 
 function load(key, fallback) {
   try {
