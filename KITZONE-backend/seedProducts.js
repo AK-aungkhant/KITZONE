@@ -2,7 +2,7 @@
 import dotenv from "dotenv";
 import mongoose from "mongoose";
 import Product from "./models/Product.js";
-import seedProducts from "../KITZONE-frontend/src/data.js";
+import seedProducts from "../src/data.js";
 
 dotenv.config();
 
